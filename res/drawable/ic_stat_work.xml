@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification small icon: clean monochrome waveform bars with a
+     correct alpha channel, so no manufacturer skin can distort it.
+     No large icon is ever set on notifications. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3.6,10 a1.1,1.1 0 0 1 2.2,0 v4 a1.1,1.1 0 0 1 -2.2,0 Z M7.8,7 a1.1,1.1 0 0 1 2.2,0 v10 a1.1,1.1 0 0 1 -2.2,0 Z M12,4 a1.1,1.1 0 0 1 2.2,0 v16 a1.1,1.1 0 0 1 -2.2,0 Z M16.2,7 a1.1,1.1 0 0 1 2.2,0 v10 a1.1,1.1 0 0 1 -2.2,0 Z M20.4,10 a1.1,1.1 0 0 1 2.2,0 v4 a1.1,1.1 0 0 1 -2.2,0 Z"
+        android:strokeWidth="0"/>
+</vector>

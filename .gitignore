@@ -1,0 +1,13 @@
+build/
+*.apk
+*.aab
+*.zip
+*.p12
+*.keystore
+signing.properties
+local.properties
+.DS_Store
+libs/*.jar
+libs/jni/
+*.onnx
+models/

@@ -1,0 +1,35 @@
+Legal notices / إشعارات قانونية
+================================
+
+This project is MIT-licensed (see LICENSE). The components below are
+not part of this repository's own code; their credits and licenses
+must stay with any build or redistribution.
+
+1. Audio separation model (downloaded manually in-app, not included
+   in this repository or in the APK):
+   UVR-MDX-NET-Voc_FT from the Ultimate Vocal Remover project,
+   used under the MIT License. Copyright belongs to its owners:
+   Ultimate Vocal Remover and its developers Anjok07 and aufr33,
+   and the MDX-Net authors.
+
+2. Lyrics recognition model (downloaded manually in-app, not
+   included in this repository or in the APK):
+   Whisper by OpenAI (small multilingual sizes), in quantized ONNX
+   form from the onnx-community project, used under the MIT and
+   Apache-2.0 licenses. Copyright belongs to its owners.
+
+3. ONNX Runtime 1.20.0 by Microsoft (fetched at build time into
+   libs/ by fetch-deps.sh from Maven Central, SHA-256 pinned; not
+   stored in this repository), used under the MIT License. Full text:
+   libs/LICENSE-onnxruntime.txt
+
+These components are provided "as is" without warranty of any kind,
+under their respective licenses.
+
+هذا المشروع برخصة MIT (انظر LICENSE). المكونات أعلاه ليست من كود
+المشروع نفسه، واعتماداتها ورخصها يجب أن تبقى مع أي بناء أو إعادة
+توزيع: نموذج الفصل UVR-MDX-NET-Voc_FT من مشروع Ultimate Vocal
+Remover (MIT)، ونموذج الكلمات Whisper من OpenAI بصيغة ONNX من
+onnx-community (MIT وApache-2.0)، ومكتبة ONNX Runtime من Microsoft
+(MIT، نصها في libs/LICENSE-onnxruntime.txt). النماذج لا تُضمَّن في
+هذا المستودع ولا في APK؛ تُنزَّل يدويًا من داخل التطبيق فقط.
